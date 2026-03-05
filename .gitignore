@@ -1,0 +1,15 @@
+# Python Caches
+__pycache__/
+*.py[cod]
+
+# Virtuelle Umgebung
+venv/
+.env
+
+# SQLite Datenbank (wichtig, die lädt man nicht hoch!)
+*.sqlite3
+*.sqlite
+*.db
+
+# VS Code Einstellungen
+.vscode/

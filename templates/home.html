@@ -1,0 +1,49 @@
+{% extends "base.html" %} {% block content %} {% with messages =
+get_flashed_messages() %} {% if messages %} {% for message in messages %}
+<dialog open class="popup">
+  <p>{{ message }}</p>
+  <a href="{{ url_for('home') }}">OK</a>
+</dialog>
+{% endfor %} {% endif %} {% endwith %}
+<div class="heading-container">
+  <h2 class="book-heading">All books 📚</h2>
+  <details class="details">
+    <summary>Sort the list</summary>
+    <div class="link-container">
+      <a href="/?sort=author">- Author</a>
+      <a href="/?sort=title">- Title</a>
+    </div>
+  </details>
+</div>
+
+<div class="container">
+  {% for book in books %}
+  <div class="book-container">
+    <form
+      action="{{ url_for('delete_book', book_id=book.book_id) }}"
+      method="post"
+      class="delete-form"
+    >
+      <button type="submit" class="delete">x</button>
+    </form>
+    <div class="image-container">
+      <img
+        src="https://covers.openlibrary.org/b/isbn/{{book.isbn}}-M.jpg"
+        alt="book cover"
+        width="130px"
+        height="180px"
+      />
+    </div>
+    <div class="data-container">
+      <h3 class="book-title">{{book.title}}</h3>
+      <p>{{book.author.name}}</p>
+      <p>ISBN: {{book.isbn}}</p>
+      <p>Jahr: {{book.publication_year}}</p>
+    </div>
+  </div>
+  {% else %}
+  <p>No books found!</p>
+  {% endfor %}
+</div>
+
+{% endblock %}

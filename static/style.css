@@ -1,0 +1,247 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: rgb(182, 181, 181);
+}
+
+header {
+  display: flex;
+  padding: 20px 60px 0px;
+  justify-content: space-between;
+  border-bottom: 3px solid skyblue;
+  color: darkslateblue;
+  text-transform: uppercase;
+  background-color: rgb(251, 250, 244);
+  box-shadow: 2px 2px 5px rgba(71, 61, 139, 0.333);
+}
+
+main {
+  padding: 40px 80px;
+  background-color: rgb(245, 239, 220);
+  min-height: 85vh;
+}
+
+h1 {
+  align-self: center;
+}
+
+h2 {
+  margin-block: 10px 30px;
+  color: darkslateblue;
+}
+
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  align-self: flex-end;
+  margin-top: 40px;
+}
+
+.btn-header {
+  padding: 10px;
+  color: rgb(251, 250, 244);
+  font-weight: bold;
+  background-color: transparent;
+  font-size: 18px;
+  margin-top: 30px;
+  text-align: none;
+  border: none;
+}
+.heading-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.link-container {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  background-color: rgb(245, 239, 220);
+  width: 100%;
+  z-index: 50;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.book-container {
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  gap: 25px;
+  background-color: rgb(254, 253, 251);
+  align-items: center;
+  width: 45%;
+  border-radius: 3px;
+  box-shadow: 2px 2px 5px rgba(71, 61, 139, 0.333);
+}
+
+.data-container {
+  width: fit-content;
+  padding-right: 35px;
+  text-align: left;
+}
+
+.image-container {
+  height: 100%;
+}
+
+.form-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-header a {
+  text-decoration: none;
+  color: hsl(197, 71%, 43%);
+  display: inline-block;
+}
+
+.btn-header a:hover {
+  color: darkslateblue;
+}
+
+.search-form {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  /* padding-bottom: 30px; */
+}
+.search-input {
+  width: 300px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px rgba(71, 61, 139, 0.333);
+}
+
+.btn-search {
+  position: absolute;
+  border: none;
+  background-color: transparent;
+  right: 0;
+  border-radius: 10px;
+  padding-inline: 30px;
+  height: 100%;
+  box-shadow: -2px -2px 5px rgba(71, 61, 139, 0.113);
+}
+
+.details {
+  position: relative;
+}
+
+.details a {
+  text-decoration: none;
+  color: darkslateblue;
+  display: inline-block;
+  margin-top: 5px;
+  padding: 5px 5px 5px 15px;
+  width: 100%;
+}
+.details a:hover {
+  background-color: darkslateblue;
+  color: rgb(245, 239, 220);
+}
+
+.book-title {
+  margin-bottom: 10px;
+}
+
+.image-container img {
+  display: block;
+  height: 100%;
+}
+
+.delete-form {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.delete {
+  border: 2px solid skyblue;
+  border-radius: 3px;
+  background-color: transparent;
+  color: hsl(197, 71%, 43%);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 0;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.form-element {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+label {
+  color: rgb(75, 75, 75);
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+input,
+.select {
+  padding: 10px;
+  width: 200px;
+}
+.btn {
+  padding: 10px 50px;
+  background-color: darkslateblue;
+  border: 1px solid skyblue;
+  border-radius: 10px;
+  color: rgb(251, 250, 244);
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+  margin: auto;
+  margin-top: 30px;
+  box-shadow: 2px 2px 5px rgba(71, 61, 139, 0.333);
+}
+
+.btn:hover {
+  color: skyblue;
+}
+
+.popup {
+  border: none;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  background-color: rgb(251, 250, 244);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup a {
+  text-decoration: none;
+  background: none;
+  padding: 15px 10px;
+  border: 2px solid skyblue;
+  border-radius: 3px;
+  color: hsl(197, 71%, 43%);
+  line-height: 0;
+}

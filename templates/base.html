@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+    <title>My books</title>
+  </head>
+  <body>
+    <header>
+      <h1>My books</h1>
+      <div class="navigation">
+        <form action="/" method="get" class="search-form">
+          <label for="search"></label>
+          <input type="text" name="search" id="search" class="search-input" />
+          <button type="submit" class="btn-search">🔎</button>
+        </form>
+        <div class="button-container">
+          <button type="button" class="btn-header">
+            <a href="{{ url_for('home') }}">Home</a>
+          </button>
+          <button type="button" class="btn-header">
+            <a href="{{ url_for('add_author') }}">Add an author</a>
+          </button>
+          <button type="button" class="btn-header">
+            <a href="{{ url_for('add_book') }}">Add a book</a>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>{% block content %} {% endblock %}</main>
+  </body>
+</html>

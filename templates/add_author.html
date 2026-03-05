@@ -1,0 +1,32 @@
+{% extends "base.html" %} {% block content %} {% with messages =
+get_flashed_messages() %} {% if messages %} {% for message in messages %}
+<dialog open class="popup">
+  <p>{{ message }}</p>
+  <a href="{{ url_for('home') }}">OK</a>
+</dialog>
+{% endfor %} {% endif %} {% endwith %}
+<h2>Add an author</h2>
+<form action="{{url_for('add_author')}}" , method="POST" class="form-element">
+  <div class="form-container">
+    <div class="input-container">
+      <label for="author_name">Name:</label>
+      <input type="text" name="author_name" required />
+    </div>
+    <div class="input-container">
+      <label for="birth">Date of birth: </label>
+      <input type="date" name="birth" />
+    </div>
+    <div class="input-container">
+      <label for="death">Date of death: </label>
+      <input type="date" name="death" />
+    </div>
+  </div>
+  <div class="button-container">
+    <button type="submit" class="btn">Save</button>
+  </div>
+</form>
+{% if success == True %}
+<p>The author was successfully added!</p>
+{% elif success == False %}
+<p>Something went wrong. Please try again.</p>
+{% endif %} {% endblock %}
